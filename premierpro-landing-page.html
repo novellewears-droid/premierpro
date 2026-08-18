@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PremierPro Commercial Cleaning | Reliable Janitorial &amp; Facility Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0A1F3D;
+    --navy-2:#0F2B54;
+    --navy-3:#132F5C;
+    --slate:#64748B;
+    --slate-light:#EEF1F6;
+    --paper:#FFFFFF;
+    --ink:#101828;
+    --ink-soft:#44506B;
+    --teal:#0EA5A0;
+    --teal-deep:#0B8580;
+    --teal-bright:#2DD9CF;
+    --line:#E2E7EF;
+    --radius:14px;
+    --shadow-sm:0 1px 2px rgba(10,31,61,0.06);
+    --shadow-md:0 8px 24px rgba(10,31,61,0.10);
+    --shadow-lg:0 20px 48px rgba(10,31,61,0.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Space Grotesk',sans-serif;
+    margin:0;
+    color:var(--navy);
+    letter-spacing:-0.01em;
+  }
+  p{margin:0;line-height:1.6;color:var(--ink-soft);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px;}
+  section{position:relative;}
+  :focus-visible{outline:3px solid var(--teal-bright);outline-offset:2px;}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;
+    color:var(--teal-deep);
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:"";width:18px;height:2px;background:var(--teal);display:inline-block;}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 26px;border-radius:9px;font-weight:600;font-size:15px;
+    border:1px solid transparent;transition:transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease, color .15s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--teal);color:#04211F;box-shadow:var(--shadow-sm);}
+  .btn-primary:hover{background:var(--teal-bright);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,0.35);}
+  .btn-outline:hover{border-color:#fff;background:rgba(255,255,255,0.08);transform:translateY(-2px);}
+  .btn-navy{background:var(--navy);color:#fff;}
+  .btn-navy:hover{background:var(--navy-3);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+  .btn-block{width:100%;}
+
+  /* ---------- Nav ---------- */
+  .nav{
+    position:sticky;top:0;z-index:100;
+    background:rgba(10,31,61,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18.5px;}
+  .brand .mark{
+    width:34px;height:34px;border-radius:8px;
+    background:linear-gradient(135deg,var(--teal),var(--teal-deep));
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 0 0 4px rgba(14,165,160,0.15);
+  }
+  .brand .mark svg{width:19px;height:19px;}
+  .nav-links{display:flex;align-items:center;gap:32px;}
+  .nav-links a{
+    color:#C7D2E2;font-size:14.5px;font-weight:500;transition:color .15s;
+  }
+  .nav-links a:hover{color:#fff;}
+  .nav-cta{display:flex;align-items:center;gap:18px;}
+  .nav .btn-primary{padding:11px 20px;font-size:14px;}
+  .nav-toggle{display:none;background:none;border:none;padding:6px;color:#fff;}
+  .nav-toggle svg{width:26px;height:26px;}
+
+  @media (max-width:900px){
+    .nav-links{
+      position:absolute;top:76px;left:0;right:0;
+      background:var(--navy);
+      flex-direction:column;align-items:stretch;gap:0;
+      padding:8px 28px 20px;
+      border-bottom:1px solid rgba(255,255,255,0.08);
+      display:none;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.06);}
+    .nav-toggle{display:block;}
+    .nav-cta .nav-links-desktop-cta{display:none;}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(ellipse 900px 500px at 85% -10%, rgba(14,165,160,0.22), transparent 60%),
+      linear-gradient(180deg,var(--navy) 0%, var(--navy-2) 100%);
+    position:relative;overflow:hidden;
+    padding:96px 0 0;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+    background-size:56px 56px;
+    mask-image:linear-gradient(180deg, transparent, black 15%, black 70%, transparent);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:center;padding-bottom:76px;}
+  .hero h1{color:#fff;font-size:clamp(34px,4.6vw,54px);line-height:1.08;font-weight:700;}
+  .hero h1 .accent{color:var(--teal-bright);}
+  .hero-sub{color:#B9C6DC;font-size:17.5px;margin-top:22px;max-width:520px;}
+  .hero-ctas{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap;}
+  .hero-note{margin-top:28px;display:flex;align-items:center;gap:10px;color:#8FA1C0;font-size:13.5px;}
+  .hero-note svg{width:16px;height:16px;color:var(--teal-bright);flex-shrink:0;}
+
+  .hero-visual{
+    position:relative;background:rgba(255,255,255,0.04);
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:18px;padding:26px;
+    backdrop-filter:blur(6px);
+  }
+  .hero-visual .panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;}
+  .hero-visual .panel-title{color:#fff;font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:#8FA1C0;}
+  .hero-visual .dot-row{display:flex;gap:6px;}
+  .hero-visual .dot{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,0.2);}
+  .hero-visual .checklist{display:flex;flex-direction:column;gap:12px;}
+  .hero-visual .check-row{
+    display:flex;align-items:center;gap:12px;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.08);
+    border-radius:10px;padding:13px 14px;
+  }
+  .hero-visual .check-row .tick{
+    width:22px;height:22px;border-radius:6px;background:var(--teal);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .hero-visual .check-row .tick svg{width:13px;height:13px;color:#04211F;}
+  .hero-visual .check-row span{color:#DCE4F1;font-size:14px;font-weight:500;}
+  .hero-visual .check-row small{margin-left:auto;color:#7488AA;font-family:'IBM Plex Mono',monospace;font-size:11.5px;}
+
+  /* ---------- Metrics bar ---------- */
+  .metrics{background:var(--navy-3);border-top:1px solid rgba(255,255,255,0.08);}
+  .metrics .wrap{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    padding:30px 28px;
+  }
+  .metric{
+    text-align:center;padding:0 18px;position:relative;
+  }
+  .metric + .metric::before{
+    content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);
+    width:1px;height:34px;background:rgba(255,255,255,0.14);
+  }
+  .metric .num{font-family:'IBM Plex Mono',monospace;color:var(--teal-bright);font-weight:600;font-size:20px;}
+  .metric .lbl{color:#B9C6DC;font-size:13.5px;margin-top:6px;}
+
+  @media (max-width:760px){
+    .metrics .wrap{grid-template-columns:1fr;gap:20px;}
+    .metric + .metric::before{display:none;}
+  }
+
+  /* ---------- Generic section heading ---------- */
+  .sec-head{max-width:640px;margin-bottom:48px;}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .sec-head h2{font-size:clamp(26px,3.2vw,36px);}
+  .sec-head p{margin-top:14px;font-size:16px;}
+
+  section.pad{padding:88px 0;}
+  .bg-light{background:var(--slate-light);}
+
+  /* ---------- Services ---------- */
+  .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+  .service-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 24px;position:relative;overflow:hidden;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .service-card::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--teal),var(--navy));
+    transform:scaleX(0);transform-origin:left;transition:transform .25s ease;
+  }
+  .service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-md);border-color:transparent;}
+  .service-card:hover::before{transform:scaleX(1);}
+  .service-icon{
+    width:46px;height:46px;border-radius:10px;
+    background:linear-gradient(135deg,rgba(14,165,160,0.14),rgba(10,31,61,0.08));
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .service-icon svg{width:23px;height:23px;color:var(--teal-deep);}
+  .service-card h3{font-size:17.5px;margin-bottom:10px;}
+  .service-card p{font-size:14.5px;}
+
+  @media (max-width:980px){.service-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.service-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Industries ---------- */
+  .industry-row{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;}
+  .industry-card{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:24px 16px;text-align:center;
+    transition:border-color .18s, transform .18s;
+  }
+  .industry-card:hover{border-color:var(--teal);transform:translateY(-4px);}
+  .industry-card .ic{
+    width:44px;height:44px;margin:0 auto 14px;border-radius:50%;
+    background:var(--navy);display:flex;align-items:center;justify-content:center;
+  }
+  .industry-card .ic svg{width:21px;height:21px;color:var(--teal-bright);}
+  .industry-card span{font-size:13.5px;font-weight:600;color:var(--navy);}
+
+  @media (max-width:900px){.industry-row{grid-template-columns:repeat(3,1fr);}}
+  @media (max-width:560px){.industry-row{grid-template-columns:repeat(2,1fr);}}
+
+  /* ---------- Why choose us ---------- */
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .why-card{background:#fff;padding:30px 24px;}
+  .why-card .qc{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--teal-deep);
+    display:flex;align-items:center;gap:8px;margin-bottom:16px;font-weight:600;letter-spacing:.04em;
+  }
+  .why-card .qc svg{width:14px;height:14px;}
+  .why-icon{width:40px;height:40px;border-radius:9px;background:var(--slate-light);display:flex;align-items:center;justify-content:center;margin-bottom:16px;}
+  .why-icon svg{width:20px;height:20px;color:var(--navy);}
+  .why-card h3{font-size:16px;margin-bottom:8px;}
+  .why-card p{font-size:14px;}
+
+  @media (max-width:980px){.why-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.why-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Quote calculator (signature element) ---------- */
+  .ticket-wrap{
+    display:grid;grid-template-columns:0.85fr 1.15fr;gap:0;
+    background:var(--navy);border-radius:20px;overflow:hidden;
+    box-shadow:var(--shadow-lg);
+  }
+  .ticket-intro{padding:52px 44px;color:#fff;position:relative;}
+  .ticket-intro .eyebrow{color:var(--teal-bright);}
+  .ticket-intro h2{color:#fff;font-size:clamp(24px,2.6vw,30px);}
+  .ticket-intro p{color:#B9C6DC;margin-top:14px;font-size:15px;}
+  .ticket-intro ul{margin-top:26px;display:flex;flex-direction:column;gap:12px;}
+  .ticket-intro li{display:flex;gap:10px;align-items:flex-start;color:#DCE4F1;font-size:14px;}
+  .ticket-intro li svg{width:16px;height:16px;color:var(--teal-bright);flex-shrink:0;margin-top:2px;}
+
+  .ticket{
+    background:#fff;margin:18px 18px 18px 0;border-radius:14px;
+    padding:34px 34px 30px;position:relative;
+    background-image:
+      radial-gradient(circle, var(--slate-light) 3px, transparent 3px);
+    background-size:100% 20px;
+    background-position:-10px 0;
+  }
+  .ticket-inner{background:#fff;border-radius:10px;}
+  .ticket-top{display:flex;justify-content:space-between;align-items:flex-start;padding-bottom:18px;border-bottom:1px dashed var(--line);margin-bottom:22px;}
+  .ticket-top .tt{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--slate);letter-spacing:.08em;text-transform:uppercase;}
+  .ticket-top .tt strong{display:block;color:var(--navy);font-size:14px;letter-spacing:0;margin-top:2px;}
+  .stamp{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;letter-spacing:.1em;
+    color:var(--teal-deep);border:1.5px solid var(--teal);border-radius:6px;
+    padding:5px 10px;transform:rotate(3deg);text-transform:uppercase;
+  }
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+  .field{display:flex;flex-direction:column;gap:7px;}
+  .field label{font-size:12.5px;font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:.04em;}
+  .field select, .field input[type="text"], .field input[type="email"]{
+    border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font-size:14.5px;
+    font-family:'Inter',sans-serif;color:var(--ink);background:#fff;
+    transition:border-color .15s;
+  }
+  .field select:focus, .field input:focus{border-color:var(--teal);outline:none;}
+  .field-full{grid-column:1/-1;}
+  .range-row{margin-bottom:22px;}
+  .range-row .range-val{display:flex;justify-content:space-between;margin-bottom:8px;}
+  .range-row .range-val strong{font-family:'IBM Plex Mono',monospace;color:var(--teal-deep);font-size:15px;}
+  input[type="range"]{
+    width:100%;accent-color:var(--teal);height:6px;
+  }
+  .estimate-box{
+    background:var(--slate-light);border-radius:10px;padding:20px 22px;
+    display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;
+    border:1px dashed var(--slate);
+  }
+  .estimate-box .lbl{font-size:12.5px;color:var(--slate);text-transform:uppercase;letter-spacing:.06em;font-weight:600;}
+  .estimate-box .val{font-family:'IBM Plex Mono',monospace;font-size:26px;color:var(--navy);font-weight:600;margin-top:4px;}
+  .estimate-box .val span{font-size:14px;color:var(--slate);font-weight:500;}
+
+  @media (max-width:900px){
+    .ticket-wrap{grid-template-columns:1fr;}
+    .ticket{margin:0 18px 18px;}
+    .field-row{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Testimonials ---------- */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .testi-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 26px;display:flex;flex-direction:column;gap:16px;
+  }
+  .stars{display:flex;gap:3px;}
+  .stars svg{width:16px;height:16px;color:#F5B800;}
+  .testi-card p.quote{font-size:15px;color:var(--ink);font-style:italic;}
+  .testi-foot{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);}
+  .testi-avatar{
+    width:40px;height:40px;border-radius:50%;background:var(--navy);
+    display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:15px;flex-shrink:0;
+  }
+  .testi-foot .name{font-size:14px;font-weight:600;color:var(--navy);}
+  .testi-foot .role{font-size:12.5px;color:var(--slate);}
+  .badge{
+    font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:600;color:var(--teal-deep);
+    background:rgba(14,165,160,0.1);padding:3px 8px;border-radius:5px;margin-left:auto;letter-spacing:.03em;
+  }
+
+  @media (max-width:980px){.testi-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Service Area ---------- */
+  .area-wrap{display:grid;grid-template-columns:0.9fr 1.1fr;gap:44px;align-items:center;}
+  .area-list{display:flex;flex-direction:column;gap:12px;}
+  .area-item{display:flex;align-items:center;gap:12px;padding:13px 16px;background:#fff;border:1px solid var(--line);border-radius:10px;}
+  .area-item svg{width:17px;height:17px;color:var(--teal-deep);flex-shrink:0;}
+  .area-item span{font-size:14.5px;font-weight:600;color:var(--navy);}
+  .area-item small{margin-left:auto;color:var(--slate);font-size:12.5px;}
+
+  .map-placeholder{
+    position:relative;border-radius:16px;overflow:hidden;
+    background:var(--navy);aspect-ratio:4/3;
+    border:1px solid var(--line);
+  }
+  .map-placeholder svg{width:100%;height:100%;}
+
+  @media (max-width:900px){.area-wrap{grid-template-columns:1fr;}}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+  .faq-q{
+    width:100%;background:none;border:none;text-align:left;
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    padding:20px 22px;font-size:15.5px;font-weight:600;color:var(--navy);font-family:'Inter',sans-serif;
+  }
+  .faq-q .plus{
+    width:24px;height:24px;border-radius:50%;border:1.5px solid var(--teal);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative;transition:transform .2s;
+  }
+  .faq-q .plus::before,.faq-q .plus::after{content:"";position:absolute;background:var(--teal-deep);}
+  .faq-q .plus::before{width:10px;height:1.6px;}
+  .faq-q .plus::after{width:1.6px;height:10px;transition:transform .2s;}
+  .faq-item.open .faq-q .plus::after{transform:scaleY(0);}
+  .faq-item.open .faq-q{color:var(--teal-deep);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease;}
+  .faq-a p{padding:0 22px 20px;font-size:14.5px;}
+
+  /* ---------- Final CTA banner ---------- */
+  .final-cta{
+    background:linear-gradient(135deg,var(--navy) 0%, var(--navy-3) 100%);
+    padding:80px 0;position:relative;overflow:hidden;
+  }
+  .final-cta::before{
+    content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;
+    background:radial-gradient(circle, rgba(14,165,160,0.25), transparent 70%);
+  }
+  .final-inner{position:relative;z-index:1;display:grid;grid-template-columns:0.9fr 1.1fr;gap:50px;align-items:center;}
+  .final-copy h2{color:#fff;font-size:clamp(26px,3.2vw,34px);}
+  .final-copy p{color:#B9C6DC;margin-top:14px;font-size:15.5px;}
+  .final-copy .hero-note{color:#8FA1C0;}
+
+  .lead-form{background:#fff;border-radius:16px;padding:30px;box-shadow:var(--shadow-lg);}
+  .lead-form .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px;}
+  .lead-form label{font-size:12.5px;font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:.03em;display:block;margin-bottom:6px;}
+  .lead-form input{
+    width:100%;border:1.5px solid var(--line);border-radius:8px;padding:12px 13px;font-size:14.5px;font-family:'Inter',sans-serif;
+  }
+  .lead-form input:focus{border-color:var(--teal);outline:none;}
+
+  @media (max-width:900px){.final-inner{grid-template-columns:1fr;}}
+  @media (max-width:560px){.lead-form .frow{grid-template-columns:1fr;}}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:#B9C6DC;padding:64px 0 28px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,0.1);}
+  .foot-brand p{color:#8FA1C0;font-size:14px;margin-top:14px;max-width:280px;}
+  .foot-col h4{color:#fff;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:16px;}
+  .foot-col ul{display:flex;flex-direction:column;gap:11px;}
+  .foot-col a{color:#B9C6DC;font-size:14px;transition:color .15s;}
+  .foot-col a:hover{color:var(--teal-bright);}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;flex-wrap:wrap;gap:16px;}
+  .foot-bottom .copy{font-size:13px;color:#7488AA;}
+  .foot-badges{display:flex;gap:10px;flex-wrap:wrap;}
+  .foot-badge{
+    font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:600;color:#B9C6DC;
+    border:1px solid rgba(255,255,255,0.18);padding:6px 10px;border-radius:6px;letter-spacing:.03em;
+  }
+  @media (max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;}}
+  @media (max-width:560px){.foot-grid{grid-template-columns:1fr;}.foot-bottom{flex-direction:column;align-items:flex-start;}}
+
+  /* ---------- Modal ---------- */
+  .modal-overlay{
+    position:fixed;inset:0;background:rgba(10,20,38,0.55);backdrop-filter:blur(3px);
+    display:none;align-items:center;justify-content:center;z-index:1000;padding:20px;
+  }
+  .modal-overlay.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:16px;padding:38px 34px;max-width:400px;width:100%;
+    text-align:center;box-shadow:var(--shadow-lg);
+    animation:pop .22s ease;
+  }
+  @keyframes pop{from{transform:scale(.92);opacity:0;}to{transform:scale(1);opacity:1;}}
+  .modal .check-circle{
+    width:56px;height:56px;border-radius:50%;background:rgba(14,165,160,0.12);
+    display:flex;align-items:center;justify-content:center;margin:0 auto 18px;
+  }
+  .modal .check-circle svg{width:28px;height:28px;color:var(--teal-deep);}
+  .modal h3{font-size:19px;margin-bottom:10px;}
+  .modal p{font-size:14.5px;}
+  .modal button{margin-top:22px;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important;transition-duration:0.001ms !important;}
+  }
+
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr;}
+    .hero-visual{order:-1;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <span class="mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#04211F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+      </span>
+      PremierPro
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#industries">Industries</a>
+      <a href="#why">Why Us</a>
+      <a href="#quote">Get Estimate</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-cta">
+      <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow">Commercial &amp; Facility Cleaning</span>
+      <h1>Reliable Commercial Cleaning for Businesses That Demand <span class="accent">Perfection.</span></h1>
+      <p class="hero-sub">Customized janitorial and facility care services trusted by offices, medical facilities, and industrial spaces.</p>
+      <div class="hero-ctas">
+        <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+      <div class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        No long-term contracts required &mdash; cancel anytime with 30 days notice.
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="panel-head">
+        <span class="panel-title">Today&rsquo;s Site Checklist</span>
+        <div class="dot-row"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+      </div>
+      <div class="checklist">
+        <div class="check-row"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Lobby &amp; common areas</span><small>07:12 AM</small></div>
+        <div class="check-row"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Restroom sanitation</span><small>07:24 AM</small></div>
+        <div class="check-row"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Floor care &amp; disinfection</span><small>07:41 AM</small></div>
+        <div class="check-row"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Final QC inspection</span><small>08:02 AM</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Metrics Bar ===== -->
+  <div class="metrics">
+    <div class="wrap">
+      <div class="metric"><div class="num">100%</div><div class="lbl">Satisfaction Guarantee</div></div>
+      <div class="metric"><div class="num">10+ YRS</div><div class="lbl">Serving Commercial Spaces</div></div>
+      <div class="metric"><div class="num">FULLY</div><div class="lbl">Insured &amp; Bonded</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ SERVICES ============ -->
+<section class="pad" id="services">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow" style="justify-content:center;">Core Services</span>
+      <h2>Facility care built around your operation</h2>
+      <p>Four core service lines, each run by trained crews and backed by our quality-control process.</p>
+    </div>
+    <div class="service-grid">
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Office &amp; Corporate Janitorial</h3>
+        <p>Nightly and daytime cleaning for workspaces, lobbies, and break rooms that keeps offices client-ready every morning.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4 7h16M6 12h12M8 17h8"/></svg></div>
+        <h3>Deep Medical &amp; Healthcare Disinfection</h3>
+        <p>Hospital-grade disinfection protocols for clinics and medical suites, aligned with infection-control standards.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="7" height="10"/><rect x="14" y="4" width="7" height="16"/><path d="M3 20h18"/></svg></div>
+        <h3>Industrial &amp; Warehouse Facility Maintenance</h3>
+        <p>Heavy-duty floor care, high-bay dusting, and maintenance programs built for logistics and production sites.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-6 7 6v12M9 21v-6h6v6"/></svg></div>
+        <h3>Post-Construction &amp; Move-In Cleaning</h3>
+        <p>Debris removal, dust abatement, and detail cleaning that gets a newly built or renovated space move-in ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES ============ -->
+<section class="pad bg-light" id="industries">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow" style="justify-content:center;">Industries Served</span>
+      <h2>Trusted across sectors with different standards</h2>
+    </div>
+    <div class="industry-row">
+      <div class="industry-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 21v-4h6v4M9 8h.01M9 12h.01M15 8h.01M15 12h.01"/></svg></div><span>Corporate Offices</span></div>
+      <div class="industry-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v6M9 5h6"/><rect x="4" y="8" width="16" height="13" rx="1"/><path d="M9 21v-5h6v5"/></svg></div><span>Healthcare &amp; Clinics</span></div>
+      <div class="industry-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="9" width="15" height="10"/><path d="M16 12h4l3 3v4h-7z"/><circle cx="5.5" cy="21.5" r="1.5"/><circle cx="18.5" cy="21.5" r="1.5"/></svg></div><span>Industrial &amp; Logistics</span></div>
+      <div class="industry-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1-5h16l1 5M4 9h16v11H4z"/><path d="M9 13h6"/></svg></div><span>Retail Stores</span></div>
+      <div class="industry-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg></div><span>Educational Institutions</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="pad" id="why">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow" style="justify-content:center;">Why Choose PremierPro</span>
+      <h2>The standard our clients hold us to</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="qc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>QC-01</div>
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 00-3-3.87M4 21v-2a4 4 0 013-3.87M12 11a4 4 0 100-8 4 4 0 000 8zM17.5 3.5a4 4 0 010 6"/></svg></div>
+        <h3>Background-Checked &amp; Vetted Staff</h3>
+        <p>Every technician passes background checks and site-specific training before setting foot on your property.</p>
+      </div>
+      <div class="why-card">
+        <div class="qc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>QC-02</div>
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C8 6 6 9.5 6 13a6 6 0 0012 0c0-3.5-2-7-6-11z"/></svg></div>
+        <h3>Custom Eco-Friendly Cleaning Plans</h3>
+        <p>Green-certified products and schedules tailored to your facility type, traffic, and compliance needs.</p>
+      </div>
+      <div class="why-card">
+        <div class="qc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>QC-03</div>
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+        <h3>24/7 Account Management &amp; Rapid Response</h3>
+        <p>A dedicated account manager and rapid-response crew are on call around the clock for urgent needs.</p>
+      </div>
+      <div class="why-card">
+        <div class="qc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>QC-04</div>
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
+        <h3>Strict Quality Control Inspections</h3>
+        <p>Scheduled and surprise inspections, scored against a documented checklist, keep every site accountable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE CALCULATOR (signature) ============ -->
+<section class="pad bg-light" id="quote">
+  <div class="wrap">
+    <div class="ticket-wrap">
+      <div class="ticket-intro">
+        <span class="eyebrow">Instant Estimate</span>
+        <h2>See your ballpark rate in seconds</h2>
+        <p>Answer three quick questions and we&rsquo;ll generate a preview estimate on the spot &mdash; a member of our team will confirm final pricing after a walkthrough.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> No obligation, no pressure</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Pricing based on real client averages</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Final quote confirmed after a free walkthrough</li>
+        </ul>
+      </div>
+
+      <div class="ticket">
+        <div class="ticket-inner">
+          <div class="ticket-top">
+            <div class="tt">Work Order Preview<strong>PremierPro Estimate</strong></div>
+            <span class="stamp">Estimate</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="facilityType">Facility Type</label>
+              <select id="facilityType">
+                <option value="0.12">Office / Corporate</option>
+                <option value="0.18">Medical / Healthcare</option>
+                <option value="0.09">Industrial / Warehouse</option>
+                <option value="0.13">Retail Store</option>
+                <option value="0.10">Educational Facility</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="frequency">Cleaning Frequency</label>
+              <select id="frequency">
+                <option value="1">Daily (5x/week)</option>
+                <option value="0.75">3x per week</option>
+                <option value="0.5">Weekly</option>
+                <option value="0.35">Bi-weekly</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="range-row">
+            <div class="range-val">
+              <label for="sqft">Approximate Square Footage</label>
+              <strong id="sqftVal" class="mono">10,000 sq ft</strong>
+            </div>
+            <input type="range" id="sqft" min="1000" max="100000" step="500" value="10000">
+          </div>
+
+          <div class="estimate-box">
+            <div>
+              <div class="lbl">Estimated Monthly Range</div>
+              <div class="val" id="estimateOut">$1,080 <span>&ndash;</span> $1,380</div>
+            </div>
+            <a href="#quote-form" class="btn btn-navy">Request Exact Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="pad" id="testimonials">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow" style="justify-content:center;">Client Feedback</span>
+      <h2>What facility teams say about us</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <p class="quote">Since switching to PremierPro, our monthly inspection scores haven&rsquo;t dropped below 96%. Their crew treats our building like it&rsquo;s their own.</p>
+        <div class="testi-foot">
+          <div class="testi-avatar">DR</div>
+          <div><div class="name">Diane Reeves</div><div class="role">Facility Manager</div></div>
+          <span class="badge">Meridian Logistics</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <p class="quote">The onboarding was fast and the account manager actually picks up the phone. We moved three regional offices onto their contract in under a month.</p>
+        <div class="testi-foot">
+          <div class="testi-avatar">JT</div>
+          <div><div class="name">Jordan Tate</div><div class="role">Office Operations Lead</div></div>
+          <span class="badge">Northfield Partners</span>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4.5L6 21l1.5-7.5L2 9h7z"/></svg>
+        </div>
+        <p class="quote">Their disinfection protocol matched our infection-control checklist line for line. That level of detail is rare from an outside vendor.</p>
+        <div class="testi-foot">
+          <div class="testi-avatar">SP</div>
+          <div><div class="name">Sofia Patel</div><div class="role">Clinic Administrator</div></div>
+          <span class="badge">Harborview Medical Group</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="pad bg-light" id="service-area">
+  <div class="wrap area-wrap">
+    <div>
+      <span class="eyebrow">Service Area</span>
+      <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:14px;">Covering the metro area and surrounding business districts</h2>
+      <p style="margin-bottom:24px;">If your facility falls within these districts, we can typically schedule a walkthrough within 48 hours.</p>
+      <div class="area-list">
+        <div class="area-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Downtown Business District</span><small>Same-day availability</small></div>
+        <div class="area-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Riverside Medical Corridor</span><small>Same-day availability</small></div>
+        <div class="area-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Westgate Industrial Park</span><small>24&ndash;48 hrs</small></div>
+        <div class="area-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Northline Retail Corridor</span><small>24&ndash;48 hrs</small></div>
+        <div class="area-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Eastpoint Business Park</span><small>48&ndash;72 hrs</small></div>
+      </div>
+    </div>
+    <div class="map-placeholder" aria-label="Stylized coverage map placeholder">
+      <svg viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice">
+        <rect width="480" height="360" fill="#0A1F3D"/>
+        <g stroke="rgba(255,255,255,0.08)" stroke-width="1">
+          <path d="M0 60H480M0 120H480M0 180H480M0 240H480M0 300H480"/>
+          <path d="M60 0V360M120 0V360M180 0V360M240 0V360M300 0V360M360 0V360M420 0V360"/>
+        </g>
+        <circle cx="240" cy="180" r="90" fill="rgba(14,165,160,0.10)"/>
+        <circle cx="240" cy="180" r="150" fill="none" stroke="rgba(14,165,160,0.25)" stroke-width="1" stroke-dasharray="4 6"/>
+        <g>
+          <circle cx="240" cy="180" r="7" fill="#2DD9CF"/>
+          <circle cx="160" cy="130" r="5" fill="#2DD9CF" opacity="0.85"/>
+          <circle cx="320" cy="150" r="5" fill="#2DD9CF" opacity="0.85"/>
+          <circle cx="180" cy="250" r="5" fill="#2DD9CF" opacity="0.85"/>
+          <circle cx="330" cy="255" r="5" fill="#2DD9CF" opacity="0.85"/>
+          <circle cx="120" cy="200" r="5" fill="#2DD9CF" opacity="0.85"/>
+        </g>
+        <text x="240" y="330" text-anchor="middle" fill="#7488AA" font-family="IBM Plex Mono, monospace" font-size="12" letter-spacing="1">METRO COVERAGE MAP &mdash; ILLUSTRATIVE</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="pad" id="faq">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow" style="justify-content:center;">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q"><span>Are you insured and bonded?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Yes. PremierPro carries full general liability insurance and bonding on every contract, and we can provide certificates of insurance directly to your property or risk manager before work begins.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>How do you create custom cleaning schedules?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>We start with a walkthrough of your facility, map high-traffic and sensitive areas, then build a schedule around your occupancy hours and industry requirements &mdash; adjusting frequency as your needs change.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What cleaning products do you use?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>We default to green-certified, eco-friendly products across most facility types, and switch to hospital-grade disinfectants for medical and healthcare environments where required.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q"><span>What happens if we aren&rsquo;t satisfied with a service?</span><span class="plus"></span></button>
+        <div class="faq-a"><p>Every contract includes our 100% satisfaction guarantee. If an area doesn&rsquo;t meet the agreed checklist, we return within 24 hours to re-clean it at no additional cost.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final-cta" id="quote-form">
+  <div class="wrap final-inner">
+    <div class="final-copy">
+      <span class="eyebrow" style="color:var(--teal-bright);">Get Started</span>
+      <h2>Ready for a Cleaner, Healthier Workspace?</h2>
+      <p>Tell us a bit about your facility and our team will follow up with a custom quote &mdash; usually within two hours.</p>
+      <div class="hero-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+        No obligation. No spam. Just a straightforward quote.
+      </div>
+    </div>
+
+    <form class="lead-form" id="leadForm">
+      <div class="frow">
+        <div>
+          <label for="leadName">Name</label>
+          <input type="text" id="leadName" name="name" placeholder="Jane Cooper" required>
+        </div>
+        <div>
+          <label for="leadBusiness">Business Name</label>
+          <input type="text" id="leadBusiness" name="business" placeholder="Cooper &amp; Co." required>
+        </div>
+      </div>
+      <div class="frow">
+        <div>
+          <label for="leadEmail">Email</label>
+          <input type="email" id="leadEmail" name="email" placeholder="jane@company.com" required>
+        </div>
+        <div>
+          <label for="leadSize">Facility Size (sq ft)</label>
+          <input type="text" id="leadSize" name="size" placeholder="e.g. 15,000" required>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Get a Free Quote</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand" style="color:#fff;">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#04211F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+          PremierPro
+        </div>
+        <p>Commercial janitorial and facility care for offices, medical facilities, and industrial spaces across the metro area.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#quote">Free Estimate</a></li>
+          <li><a href="#service-area">Service Area</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#quote-form">Get a Quote</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>(555) 018-4420</li>
+          <li>quotes@premierprocleaning.com</li>
+          <li>1420 Ironbridge Ave, Suite 300</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="copy">&copy; 2026 PremierPro Commercial Cleaning. All rights reserved.</span>
+      <div class="foot-badges">
+        <span class="foot-badge">LICENSED</span>
+        <span class="foot-badge">INSURED &amp; BONDED</span>
+        <span class="foot-badge">EPA SAFER CHOICE</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ CONFIRMATION MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="check-circle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+    <h3>Thank you!</h3>
+    <p>We&rsquo;ve received your details and will send a custom quote within 2 hours.</p>
+    <button class="btn btn-navy" id="modalClose">Close</button>
+  </div>
+</div>
+
+<script>
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(other => {
+        if (other !== item) {
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = null;
+        }
+      });
+      if (isOpen) {
+        item.classList.remove('open');
+        a.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Quote calculator
+  const facilityType = document.getElementById('facilityType');
+  const frequency = document.getElementById('frequency');
+  const sqft = document.getElementById('sqft');
+  const sqftVal = document.getElementById('sqftVal');
+  const estimateOut = document.getElementById('estimateOut');
+
+  function fmt(n){
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function updateEstimate(){
+    const rate = parseFloat(facilityType.value);
+    const freq = parseFloat(frequency.value);
+    const area = parseFloat(sqft.value);
+    sqftVal.textContent = area.toLocaleString('en-US') + ' sq ft';
+    const base = rate * area * freq;
+    const low = base * 0.9;
+    const high = base * 1.18;
+    estimateOut.innerHTML = fmt(low) + ' <span>&ndash;</span> ' + fmt(high);
+  }
+  [facilityType, frequency, sqft].forEach(el => el.addEventListener('input', updateEstimate));
+  updateEstimate();
+
+  // Lead form submission -> modal
+  const leadForm = document.getElementById('leadForm');
+  const modalOverlay = document.getElementById('modalOverlay');
+  const modalClose = document.getElementById('modalClose');
+
+  leadForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    modalOverlay.classList.add('show');
+    leadForm.reset();
+  });
+  modalClose.addEventListener('click', () => modalOverlay.classList.remove('show'));
+  modalOverlay.addEventListener('click', (e) => {
+    if (e.target === modalOverlay) modalOverlay.classList.remove('show');
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') modalOverlay.classList.remove('show');
+  });
+</script>
+
+</body>
+</html>
